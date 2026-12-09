@@ -1,35 +1,99 @@
 
+import "./App.css";
+
 import {
   ArrowUpRight,
-  Code,
+  Code2,
   Mail,
   MessageCircle,
   Layers,
   Database,
   Smartphone,
-  Globe
+  Globe,
+  Sparkles,
+  BriefcaseBusiness,
+  CheckCircle2,
+  Workflow,
+  Monitor
 } from "lucide-react";
 
 function App() {
-  const email = "ali.hassan.official.002@gmail.com";
-  const whatsapp = "923094544002";
+  const email = "hassan.website.dev@gmail.com";
+  const whatsapp = "923254081009";
 
-  const github = "https://github.com/alihassanofficial002-cyber";
+  const github =
+    "https://github.com/alihassanofficial002-cyber";
 
   const propertyHub =
     "https://propertyhub-sigma-ten.vercel.app";
 
+  const portfolioMessage =
+    "Hi, I am interested in discussing a website or web application project.";
+
+  const services = [
+    {
+      icon: <Globe />,
+      title: "Custom Website Development",
+      description:
+        "Professional, responsive websites designed around your business goals."
+    },
+    {
+      icon: <Layers />,
+      title: "Web Application Development",
+      description:
+        "Functional web applications with custom features and user-friendly interfaces."
+    },
+    {
+      icon: <Database />,
+      title: "Admin Dashboards",
+      description:
+        "Easy-to-use dashboards to manage your business data and content."
+    },
+    {
+      icon: <Workflow />,
+      title: "Database Integration",
+      description:
+        "Connect your application with databases and authentication systems."
+    },
+    {
+      icon: <Smartphone />,
+      title: "Responsive Design",
+      description:
+        "Web experiences that work smoothly across mobile, tablet and desktop."
+    },
+    {
+      icon: <BriefcaseBusiness />,
+      title: "Website Maintenance",
+      description:
+        "Ongoing technical support, improvements and website updates."
+    }
+  ];
+
+  const technologies = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Vite",
+    "Supabase",
+    "GitHub",
+    "Capacitor"
+  ];
+
   return (
-    <div className="portfolio">
+    <div className="portfolio" id="home">
+
+      {/* NAVIGATION */}
 
       <nav className="navbar">
         <a href="#home" className="logo">
-          Ali<span>.</span>
+          Hassan<span>.</span>
         </a>
 
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#about">About</a>
+          <a href="#services">Services</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
@@ -41,49 +105,59 @@ function App() {
       </nav>
 
       <main>
-        <section className="hero" id="home">
+
+        {/* HERO SECTION */}
+
+        <section className="hero">
+
           <div className="hero-content">
 
             <div className="availability">
-              <span></span> AVAILABLE FOR FREELANCE
+              <span></span>
+              AVAILABLE FOR PROJECTS
             </div>
 
             <p className="eyebrow">
-              HELLO, I'M ALI HASSAN
+              HELLO, I'M HASSAN RAJPOOT
             </p>
 
             <h1>
-              Building Digital
+              I Build Custom
               <br />
-              Experiences That
+              Digital Solutions
               <br />
-              <span>Make An Impact.</span>
+              <span>For Your Business.</span>
             </h1>
 
             <p className="hero-description">
-              I'm a Web Developer focused on creating
-              modern, responsive and user-friendly
-              web applications.
+              I develop modern websites and custom web
+              applications that help businesses build
+              their online presence, improve workflows
+              and bring ideas to life.
             </p>
 
             <div className="hero-buttons">
+
               <a href="#projects" className="primary-button">
-                Explore My Work <ArrowUpRight size={18} />
+                Explore My Work
+                <ArrowUpRight size={18} />
               </a>
 
               <a href="#contact" className="secondary-button">
-                Contact Me
+                Start a Project
               </a>
+
             </div>
 
             <div className="social-links">
+
               <a
                 href={github}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
               >
-                <Code size={20} />
+                <Code2 size={20} />
               </a>
 
               <a
@@ -101,105 +175,227 @@ function App() {
               >
                 <MessageCircle size={20} />
               </a>
+
             </div>
 
           </div>
 
+          {/* HERO VISUAL */}
+
           <div className="hero-visual">
+
+            <div className="aurora-glow"></div>
+
             <div className="visual-card">
 
               <div className="visual-top">
                 <span>MY DEVELOPMENT SPACE</span>
-                <Code size={22} />
+                <Sparkles size={21} />
               </div>
 
               <div className="code-window">
-                <p><span>const</span> developer = {"{"}</p>
-                <p className="indent">name: <b>'Ali Hassan'</b>,</p>
-                <p className="indent">role: <b>'Web Developer'</b>,</p>
-                <p className="indent">frontend: <b>'React'</b>,</p>
-                <p className="indent">backend: <b>'Supabase'</b>,</p>
-                <p className="indent">passion: <b>'Building'</b></p>
+
+                <p>
+                  <span>const</span> developer = {"{"}
+                </p>
+
+                <p className="indent">
+                  name: <b>'Hassan Rajpoot'</b>,
+                </p>
+
+                <p className="indent">
+                  role: <b>'Web Developer'</b>,
+                </p>
+
+                <p className="indent">
+                  services: <b>'Custom Solutions'</b>,
+                </p>
+
+                <p className="indent">
+                  frontend: <b>'React'</b>,
+                </p>
+
+                <p className="indent">
+                  database: <b>'Supabase'</b>,
+                </p>
+
+                <p className="indent">
+                  focus: <b>'Your Ideas'</b>
+                </p>
+
                 <p>{"}"}</p>
+
               </div>
 
               <div className="tech-tags">
                 <span>React</span>
-                <span>Vite</span>
+                <span>JavaScript</span>
                 <span>Supabase</span>
               </div>
 
             </div>
 
             <div className="floating-icon icon-one">
-              <Code size={25} />
+              <Code2 size={25} />
             </div>
 
             <div className="floating-icon icon-two">
               <Layers size={25} />
             </div>
+
           </div>
+
         </section>
 
+        {/* ABOUT SECTION */}
+
         <section className="about section" id="about">
-          <p className="section-label">01 / ABOUT ME</p>
+
+          <p className="section-label">
+            01 / ABOUT ME
+          </p>
 
           <h2>
-            Turning ideas into <span>digital reality.</span>
+            Turning your ideas into
+            <span> digital solutions.</span>
           </h2>
 
           <p className="section-description">
-            I'm an aspiring full-stack web developer who enjoys
-            building practical digital solutions. My focus is on
-            learning modern technologies and creating real-world
-            applications that solve everyday problems.
+            I'm a web developer focused on creating
+            practical digital solutions for businesses
+            and individuals. I work with modern web
+            technologies to build responsive websites,
+            custom web applications and easy-to-manage
+            digital platforms.
+
+            <br /><br />
+
+            My approach is simple: understand the
+            requirement, plan the solution and build
+            something useful, reliable and easy to use.
           </p>
+
         </section>
 
-        <section className="skills section" id="skills">
-          <p className="section-label">02 / MY TOOLKIT</p>
+        {/* SERVICES SECTION */}
 
-          <h2>Technologies I work with.</h2>
+        <section className="services section" id="services">
+
+          <p className="section-label">
+            02 / WHAT I OFFER
+          </p>
+
+          <h2>
+            Solutions built around
+            <span> your needs.</span>
+          </h2>
+
+          <p className="section-description">
+            From business websites to custom web
+            applications, I help turn your requirements
+            into functional digital experiences.
+          </p>
+
+          <div className="services-grid">
+
+            {services.map((service, index) => (
+              <div className="service-card" key={index}>
+                <div className="service-icon">
+                  {service.icon}
+                </div>
+
+                <h3>{service.title}</h3>
+
+                <p>{service.description}</p>
+
+                <ArrowUpRight className="service-arrow" size={19} />
+              </div>
+            ))}
+
+          </div>
+
+        </section>
+
+        {/* SKILLS SECTION */}
+
+        <section className="skills section" id="skills">
+
+          <p className="section-label">
+            03 / MY TOOLKIT
+          </p>
+
+          <h2>
+            Technologies I work with.
+          </h2>
+
+          <p className="section-description">
+            Tools and technologies I use to build
+            modern web experiences.
+          </p>
 
           <div className="skills-grid">
 
             <div className="skill-card">
-              <Code />
-              <h3>React</h3>
-              <p>Frontend development</p>
-            </div>
-
-            <div className="skill-card">
-              <Globe />
-              <h3>JavaScript</h3>
-              <p>Web functionality</p>
+              <Code2 />
+              <h3>Frontend Development</h3>
+              <p>HTML, CSS, JavaScript, React</p>
             </div>
 
             <div className="skill-card">
               <Database />
-              <h3>Supabase</h3>
-              <p>Database and authentication</p>
+              <h3>Backend & Database</h3>
+              <p>Supabase, Database Integration</p>
+            </div>
+
+            <div className="skill-card">
+              <Monitor />
+              <h3>Web Development</h3>
+              <p>Vite, Responsive Interfaces</p>
             </div>
 
             <div className="skill-card">
               <Smartphone />
-              <h3>Responsive Design</h3>
-              <p>Mobile-friendly interfaces</p>
+              <h3>Mobile Integration</h3>
+              <p>Capacitor, Mobile-friendly Apps</p>
             </div>
 
           </div>
+
+          <div className="technology-list">
+            {technologies.map((technology) => (
+              <span key={technology}>
+                {technology}
+              </span>
+            ))}
+          </div>
+
         </section>
 
-        <section className="projects section" id="projects">
-          <p className="section-label">03 / SELECTED WORK</p>
+        {/* PROJECTS SECTION */}
 
-          <h2>Projects I've built.</h2>
+        <section className="projects section" id="projects">
+
+          <p className="section-label">
+            04 / SELECTED WORK
+          </p>
+
+          <h2>
+            Projects I've built.
+          </h2>
+
+          <p className="section-description">
+            A look at some of my development work
+            and practical projects.
+          </p>
 
           <div className="project-card">
 
-            <div className="project-number">01</div>
+            <div className="project-number">
+              01
+            </div>
 
             <div className="project-info">
+
               <span className="project-type">
                 WEB APPLICATION
               </span>
@@ -207,9 +403,11 @@ function App() {
               <h3>PropertyHub</h3>
 
               <p>
-                A property listing platform built to help users
-                explore properties for sale and rent, with an
-                administration dashboard for managing listings.
+                A property listing platform that allows
+                visitors to explore properties for sale
+                and rent. It includes an admin dashboard
+                to add, edit, delete and manage property
+                listings.
               </p>
 
               <div className="project-tags">
@@ -225,8 +423,10 @@ function App() {
                 rel="noreferrer"
                 className="project-link"
               >
-                Visit Live Project <ArrowUpRight size={18} />
+                Visit Live Project
+                <ArrowUpRight size={18} />
               </a>
+
             </div>
 
             <div className="project-icon">
@@ -234,22 +434,94 @@ function App() {
             </div>
 
           </div>
+
+          <div className="project-note">
+            <CheckCircle2 size={18} />
+            More projects and case studies coming soon.
+          </div>
+
         </section>
 
-        <section className="contact section" id="contact">
-          <p className="section-label">04 / GET IN TOUCH</p>
+        {/* WORK PROCESS */}
 
-          <h2>Have a project in mind?</h2>
+        <section className="process section">
+
+          <p className="section-label">
+            05 / HOW I WORK
+          </p>
+
+          <h2>
+            A simple process.
+            <span> Clear results.</span>
+          </h2>
+
+          <div className="process-grid">
+
+            <div className="process-card">
+              <span>01</span>
+              <h3>Understand</h3>
+              <p>
+                Discuss your business, goals and
+                project requirements.
+              </p>
+            </div>
+
+            <div className="process-card">
+              <span>02</span>
+              <h3>Plan & Design</h3>
+              <p>
+                Prepare the structure and design
+                according to your needs.
+              </p>
+            </div>
+
+            <div className="process-card">
+              <span>03</span>
+              <h3>Develop</h3>
+              <p>
+                Build and test your website or
+                application.
+              </p>
+            </div>
+
+            <div className="process-card">
+              <span>04</span>
+              <h3>Deliver</h3>
+              <p>
+                Complete the agreed project and
+                provide handover support.
+              </p>
+            </div>
+
+          </div>
+
+        </section>
+
+        {/* CONTACT SECTION */}
+
+        <section className="contact section" id="contact">
+
+          <p className="section-label">
+            06 / GET IN TOUCH
+          </p>
+
+          <h2>
+            Have an idea?
+            <br />
+            <span>Let's build it.</span>
+          </h2>
 
           <p>
-            Let's work together and build something meaningful.
-            Feel free to contact me through email or WhatsApp.
+            Have a website or web application in mind?
+            Tell me about your project. I'd be happy
+            to discuss your requirements and explore
+            how we can work together.
           </p>
 
           <div className="hero-buttons">
 
             <a
-              href={`mailto:${email}`}
+              href={`mailto:${email}?subject=Project%20Inquiry`}
               className="primary-button"
             >
               <Mail size={18} />
@@ -258,7 +530,7 @@ function App() {
             </a>
 
             <a
-              href={`https://wa.me/${whatsapp}?text=Hi%20Ali%2C%20I%20am%20interested%20in%20your%20web%20development%20services.`}
+              href={`https://wa.me/${whatsapp}?text=${encodeURIComponent(portfolioMessage)}`}
               target="_blank"
               rel="noreferrer"
               className="secondary-button"
@@ -269,16 +541,45 @@ function App() {
             </a>
 
           </div>
+
+          <div className="contact-details">
+
+            <a href={`mailto:${email}`}>
+              <Mail size={18} />
+              {email}
+            </a>
+
+            <a
+              href={`https://wa.me/${whatsapp}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <MessageCircle size={18} />
+              +92 325 4081009
+            </a>
+
+          </div>
+
         </section>
 
       </main>
 
+      {/* FOOTER */}
+
       <footer>
+
         <a href="#home" className="logo">
-          Ali<span>.</span>
+          Hassan<span>.</span>
         </a>
 
-        <p>© 2026 Ali Hassan. Built with React.</p>
+        <p>
+          © 2026 Hassan Rajpoot. Built with React.
+        </p>
+
+        <a href="#home" className="back-to-top">
+          Back to top <ArrowUpRight size={16} />
+        </a>
+
       </footer>
 
     </div>
