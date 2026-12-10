@@ -373,74 +373,136 @@ function App() {
 
         {/* PROJECTS SECTION */}
 
-        <section className="projects section" id="projects">
+       ```jsx
+<section className="projects section" id="projects">
 
-          <p className="section-label">
-            04 / SELECTED WORK
-          </p>
+  <p className="section-label">
+    04 / SELECTED WORK
+  </p>
 
-          <h2>
-            Projects I've built.
-          </h2>
+  <h2>
+    Projects I've built.
+  </h2>
 
-          <p className="section-description">
-            A look at some of my development work
-            and practical projects.
-          </p>
+  <p className="section-description">
+    A look at some of my development work
+    and practical projects.
+  </p>
 
-          <div className="project-card">
+  {/* PROJECT 01 — PROPERTYHUB */}
 
-            <div className="project-number">
-              01
-            </div>
+  <div className="project-card">
 
-            <div className="project-info">
+    <div className="project-number">
+      01
+    </div>
 
-              <span className="project-type">
-                WEB APPLICATION
-              </span>
+    <div className="project-info">
 
-              <h3>PropertyHub</h3>
+      <span className="project-type">
+        WEB APPLICATION
+      </span>
 
-              <p>
-                A property listing platform that allows
-                visitors to explore properties for sale
-                and rent. It includes an admin dashboard
-                to add, edit, delete and manage property
-                listings.
-              </p>
+      <h3>PropertyHub</h3>
 
-              <div className="project-tags">
-                <span>React</span>
-                <span>Vite</span>
-                <span>Supabase</span>
-                <span>Capacitor</span>
-              </div>
+      <p>
+        A property listing platform that allows
+        visitors to explore properties for sale
+        and rent. It includes an admin dashboard
+        to add, edit, delete and manage property
+        listings.
+      </p>
 
-              <a
-                href={propertyHub}
-                target="_blank"
-                rel="noreferrer"
-                className="project-link"
-              >
-                Visit Live Project
-                <ArrowUpRight size={18} />
-              </a>
+      <div className="project-tags">
+        <span>React</span>
+        <span>Vite</span>
+        <span>Supabase</span>
+        <span>Capacitor</span>
+      </div>
 
-            </div>
+      <a
+        href={propertyHub}
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        Visit Live Project
+        <ArrowUpRight size={18} />
+      </a>
 
-            <div className="project-icon">
-              <Layers size={65} />
-            </div>
+    </div>
 
-          </div>
+    <div className="project-icon">
+      <Layers size={65} />
+    </div>
 
-          <div className="project-note">
-            <CheckCircle2 size={18} />
-            More projects and case studies coming soon.
-          </div>
+  </div>
 
-        </section>
+  {/* PROJECT 02 — CEDARSTONE */}
+
+  <div className="project-card">
+
+    <div className="project-number">
+      02
+    </div>
+
+    <div className="project-info">
+
+      <span className="project-type">
+        HOSPITALITY WEBSITE
+      </span>
+
+      <h3>Cedarstone Hospitality Group</h3>
+
+      <p>
+        An independent portfolio concept for a hospitality
+        and property management group. Features a modern
+        responsive design with dedicated service pages,
+        resources, careers and contact sections.
+      </p>
+
+      <div className="project-tags">
+        <span>Next.js</span>
+        <span>TypeScript</span>
+        <span>Tailwind CSS</span>
+        <span>Responsive Design</span>
+      </div>
+
+      <a
+        href="https://cedarstone-hospitality.vercel.app/"
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        Visit Live Project
+        <ArrowUpRight size={18} />
+      </a>
+
+      <a
+        href="https://github.com/alihassanofficial002-cyber/cedarstone-hospitality"
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        View Source Code
+        <ArrowUpRight size={18} />
+      </a>
+
+    </div>
+
+    <div className="project-icon">
+      <Layers size={65} />
+    </div>
+
+  </div>
+
+  <div className="project-note">
+    <CheckCircle2 size={18} />
+    More projects and case studies coming soon.
+  </div>
+
+</section>
+```
 
         {/* WORK PROCESS */}
 
