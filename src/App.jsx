@@ -1,4 +1,3 @@
-
 import "./App.css";
 
 import {
@@ -35,37 +34,37 @@ function App() {
       icon: <Globe />,
       title: "Custom Website Development",
       description:
-        "Professional, responsive websites designed around your business goals."
+        "Professional, responsive business websites designed to showcase your services, build credibility and support your business goals."
     },
     {
       icon: <Layers />,
       title: "Web Application Development",
       description:
-        "Functional web applications with custom features and user-friendly interfaces."
+        "Custom React web applications with practical features, interactive interfaces and solutions tailored to your requirements."
     },
     {
       icon: <Database />,
       title: "Admin Dashboards",
       description:
-        "Easy-to-use dashboards to manage your business data and content."
+        "Easy-to-use admin dashboards that help you manage business data, website content, users and daily operations."
     },
     {
       icon: <Workflow />,
       title: "Database Integration",
       description:
-        "Connect your application with databases and authentication systems."
+        "Database integration, authentication systems and backend functionality using modern technologies such as Supabase."
     },
     {
       icon: <Smartphone />,
-      title: "Responsive Design",
+      title: "Responsive Web Design",
       description:
-        "Web experiences that work smoothly across mobile, tablet and desktop."
+        "Mobile-friendly websites and web applications that provide a smooth experience across phones, tablets and desktops."
     },
     {
       icon: <BriefcaseBusiness />,
       title: "Website Maintenance",
       description:
-        "Ongoing technical support, improvements and website updates."
+        "Website updates, technical improvements, bug fixes and ongoing support to help keep your website running smoothly."
     }
   ];
 
@@ -85,7 +84,7 @@ function App() {
 
       {/* NAVIGATION */}
 
-      <nav className="navbar">
+      <nav className="navbar" aria-label="Main navigation">
         <a href="#home" className="logo">
           Hassan<span>.</span>
         </a>
@@ -122,18 +121,20 @@ function App() {
             </p>
 
             <h1>
-              I Build Custom
+              Freelance Web Developer
               <br />
-              Digital Solutions
+              Building Custom
               <br />
-              <span>For Your Business.</span>
+              <span>Digital Solutions.</span>
             </h1>
 
             <p className="hero-description">
-              I develop modern websites and custom web
-              applications that help businesses build
-              their online presence, improve workflows
-              and bring ideas to life.
+              I'm a freelance web developer based in Faisalabad,
+              Pakistan, working with businesses locally and
+              internationally. I build responsive websites,
+              React web applications and custom admin dashboards
+              that help businesses grow their online presence
+              and manage their operations efficiently.
             </p>
 
             <div className="hero-buttons">
@@ -208,7 +209,7 @@ function App() {
                 </p>
 
                 <p className="indent">
-                  services: <b>'Custom Solutions'</b>,
+                  location: <b>'Pakistan'</b>,
                 </p>
 
                 <p className="indent">
@@ -220,7 +221,7 @@ function App() {
                 </p>
 
                 <p className="indent">
-                  focus: <b>'Your Ideas'</b>
+                  focus: <b>'Custom Solutions'</b>
                 </p>
 
                 <p>{"}"}</p>
@@ -256,23 +257,31 @@ function App() {
           </p>
 
           <h2>
-            Turning your ideas into
-            <span> digital solutions.</span>
+            Your Web Development Partner for
+            <span> Digital Solutions.</span>
           </h2>
 
           <p className="section-description">
-            I'm a web developer focused on creating
-            practical digital solutions for businesses
-            and individuals. I work with modern web
-            technologies to build responsive websites,
-            custom web applications and easy-to-manage
-            digital platforms.
+            I'm Hassan Rajpoot, a freelance web developer
+            based in Faisalabad, Pakistan. I specialize in
+            creating modern websites, React web applications
+            and custom digital solutions for businesses and
+            individuals.
 
             <br /><br />
 
-            My approach is simple: understand the
-            requirement, plan the solution and build
-            something useful, reliable and easy to use.
+            I work with modern technologies such as React,
+            JavaScript and Supabase to develop responsive,
+            functional and easy-to-manage digital products.
+            My goal is to understand your requirements and
+            turn your ideas into practical online solutions.
+
+            <br /><br />
+
+            Whether you need a professional business website,
+            a custom web application or an admin dashboard,
+            I focus on building solutions that are reliable,
+            user-friendly and aligned with your goals.
           </p>
 
         </section>
@@ -286,14 +295,14 @@ function App() {
           </p>
 
           <h2>
-            Solutions built around
-            <span> your needs.</span>
+            Web Development Services
+            <span> For Your Business.</span>
           </h2>
 
           <p className="section-description">
-            From business websites to custom web
-            applications, I help turn your requirements
-            into functional digital experiences.
+            I provide custom website development and web
+            application solutions for businesses, startups
+            and individuals in Pakistan and internationally.
           </p>
 
           <div className="services-grid">
@@ -325,12 +334,13 @@ function App() {
           </p>
 
           <h2>
-            Technologies I work with.
+            Technologies I Work With.
           </h2>
 
           <p className="section-description">
-            Tools and technologies I use to build
-            modern web experiences.
+            Modern development tools and technologies
+            I use to create responsive websites,
+            web applications and database-driven solutions.
           </p>
 
           <div className="skills-grid">
@@ -373,136 +383,141 @@ function App() {
 
         {/* PROJECTS SECTION */}
 
-       ```jsx
-<section className="projects section" id="projects">
+        <section className="projects section" id="projects">
 
-  <p className="section-label">
-    04 / SELECTED WORK
-  </p>
+          <p className="section-label">
+            04 / SELECTED WORK
+          </p>
 
-  <h2>
-    Projects I've built.
-  </h2>
+          <h2>
+            Web Development Projects.
+          </h2>
 
-  <p className="section-description">
-    A look at some of my development work
-    and practical projects.
-  </p>
+          <p className="section-description">
+            Explore selected website and web application
+            projects showcasing my development skills
+            and practical solutions.
+          </p>
 
-  {/* PROJECT 01 — PROPERTYHUB */}
+          {/* PROJECT 01 — PROPERTYHUB */}
 
-  <div className="project-card">
+          <div className="project-card">
 
-    <div className="project-number">
-      01
-    </div>
+            <div className="project-number">
+              01
+            </div>
 
-    <div className="project-info">
+            <div className="project-info">
 
-      <span className="project-type">
-        WEB APPLICATION
-      </span>
+              <span className="project-type">
+                WEB APPLICATION
+              </span>
 
-      <h3>PropertyHub</h3>
+              <h3>PropertyHub</h3>
 
-      <p>
-        A property listing platform that allows
-        visitors to explore properties for sale
-        and rent. It includes an admin dashboard
-        to add, edit, delete and manage property
-        listings.
-      </p>
+              <p>
+                PropertyHub is a property listing web application
+                designed to help visitors explore properties
+                available for sale and rent. It includes property
+                categories, search and filtering features, and
+                an admin dashboard for managing property listings.
 
-      <div className="project-tags">
-        <span>React</span>
-        <span>Vite</span>
-        <span>Supabase</span>
-        <span>Capacitor</span>
-      </div>
+                Built with React, Vite and Supabase, the platform
+                provides a practical solution for property
+                businesses looking to manage their listings online.
+              </p>
 
-      <a
-        href={propertyHub}
-        target="_blank"
-        rel="noreferrer"
-        className="project-link"
-      >
-        Visit Live Project
-        <ArrowUpRight size={18} />
-      </a>
+              <div className="project-tags">
+                <span>React</span>
+                <span>Vite</span>
+                <span>Supabase</span>
+                <span>Capacitor</span>
+              </div>
 
-    </div>
+              <a
+                href={propertyHub}
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                Visit Live Project
+                <ArrowUpRight size={18} />
+              </a>
 
-    <div className="project-icon">
-      <Layers size={65} />
-    </div>
+            </div>
 
-  </div>
+            <div className="project-icon">
+              <Layers size={65} />
+            </div>
 
-  {/* PROJECT 02 — CEDARSTONE */}
+          </div>
 
-  <div className="project-card">
+          {/* PROJECT 02 — CEDARSTONE */}
 
-    <div className="project-number">
-      02
-    </div>
+          <div className="project-card">
 
-    <div className="project-info">
+            <div className="project-number">
+              02
+            </div>
 
-      <span className="project-type">
-        HOSPITALITY WEBSITE
-      </span>
+            <div className="project-info">
 
-      <h3>Cedarstone Hospitality Group</h3>
+              <span className="project-type">
+                HOSPITALITY WEBSITE
+              </span>
 
-      <p>
-        An independent portfolio concept for a hospitality
-        and property management group. Features a modern
-        responsive design with dedicated service pages,
-        resources, careers and contact sections.
-      </p>
+              <h3>Cedarstone Hospitality Group</h3>
 
-      <div className="project-tags">
-        <span>Next.js</span>
-        <span>TypeScript</span>
-        <span>Tailwind CSS</span>
-        <span>Responsive Design</span>
-      </div>
+              <p>
+                A hospitality and property management website
+                concept featuring a modern responsive interface.
+                The project includes dedicated service pages,
+                resources, careers and contact sections, designed
+                to present business information through a clear
+                and professional online experience.
+              </p>
 
-      <a
-        href="https://cedarstone-hospitality.vercel.app/"
-        target="_blank"
-        rel="noreferrer"
-        className="project-link"
-      >
-        Visit Live Project
-        <ArrowUpRight size={18} />
-      </a>
+              <div className="project-tags">
+                <span>Next.js</span>
+                <span>TypeScript</span>
+                <span>Tailwind CSS</span>
+                <span>Responsive Design</span>
+              </div>
 
-      <a
-        href="https://github.com/alihassanofficial002-cyber/cedarstone-hospitality"
-        target="_blank"
-        rel="noreferrer"
-        className="project-link"
-      >
-        View Source Code
-        <ArrowUpRight size={18} />
-      </a>
+              <a
+                href="https://cedarstone-hospitality.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                Visit Live Project
+                <ArrowUpRight size={18} />
+              </a>
 
-    </div>
+              <a
+                href="https://github.com/alihassanofficial002-cyber/cedarstone-hospitality"
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                View Source Code
+                <ArrowUpRight size={18} />
+              </a>
 
-    <div className="project-icon">
-      <Layers size={65} />
-    </div>
+            </div>
 
-  </div>
+            <div className="project-icon">
+              <Layers size={65} />
+            </div>
 
-  <div className="project-note">
-    <CheckCircle2 size={18} />
-    More projects and case studies coming soon.
-  </div>
+          </div>
 
-</section>
-```
+          <div className="project-note">
+            <CheckCircle2 size={18} />
+            More projects and case studies coming soon.
+          </div>
+
+        </section>
 
         {/* WORK PROCESS */}
 
@@ -513,8 +528,8 @@ function App() {
           </p>
 
           <h2>
-            A simple process.
-            <span> Clear results.</span>
+            A Simple Process.
+            <span> Clear Results.</span>
           </h2>
 
           <div className="process-grid">
@@ -568,16 +583,17 @@ function App() {
           </p>
 
           <h2>
-            Have an idea?
+            Have an Idea?
             <br />
-            <span>Let's build it.</span>
+            <span>Let's Build It.</span>
           </h2>
 
           <p>
-            Have a website or web application in mind?
-            Tell me about your project. I'd be happy
-            to discuss your requirements and explore
-            how we can work together.
+            Looking for a freelance web developer in Pakistan
+            or need help with a website or web application?
+            Tell me about your project. I'd be happy to
+            discuss your requirements and explore how
+            we can work together.
           </p>
 
           <div className="hero-buttons">
